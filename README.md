@@ -34,4 +34,4 @@ models evaluated honestly, and software that works end to end.
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · ✉️ YOUR-EMAIL
+[LinkedIn]([https://www.linkedin.com](https://www.linkedin.com/in/michail-frantzeskakis-b7ba232b3/)/in/YOUR-LINKEDIN)
