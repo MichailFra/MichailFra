@@ -22,22 +22,22 @@ models evaluated honestly, and software that works end to end.
 **[NTUA Map](https://github.com/NikosSmyrnakis/NTUA-MAP): campus navigation app with AI assistant** · *team project* · Flutter, Firebase, Gemini API, Figma
 - Integrated an AI assistant using the Gemini API, grounded in a structured reference file to answer questions on
   course and exam schedules and other campus information.
-- Designed the UI/UX in Figma and implemented it in Flutter: interactive maps, live location, voice search,
+- Collaborated to design the UI/UX in Figma and implement it in Flutter, featuring interactive maps, live location, voice search,
   NFC check-ins, a gamified rewards system and Firebase authentication.
 
 **[EEG sleep–wake classification](https://github.com/MichailFra/eeg-sleep-wake-state-classification)** · *team project* · Python, scikit-learn, PyTorch, MNE
 - Preprocessed Sleep-EDF EEG recordings with signal filtering and spectral feature extraction (Welch's method).
 - Trained and compared classical ML models and CNN, GRU and Transformer networks, using subject-independent
-  5-fold cross-validation.
+  5-fold cross-validation and appropriate evaluation metrics, in collaboration with fellow students.
 
 **[Hospital database](https://github.com/MichailFra/Hospital_DB)** · *team of 3* · MySQL/MariaDB, Node.js, Express
-- Designed a relational database with 27 tables covering staffing, triage, admissions, ICD-10 diagnoses,
-  DRG-based billing and EMA-coded prescriptions, and wrote 15 SQL queries for hospital reporting and analysis.
+- Co-designed a relational database with 27 tables covering staffing, triage, admissions, ICD-10 diagnoses,
+  DRG-based billing and EMA-coded prescriptions, and 15 SQL queries for hospital reporting and analysis.
 - Implemented 28 triggers and stored procedures enforcing shift composition and rest periods, room and staff
   overlap checks, cyclic-supervision prevention and allergy checks.
 - Added indexes and assessed query performance with `EXPLAIN ANALYZE`.
 
-### 🔬 Other work (not on GitHub)
+### 🔬 Other work
 
 **Greek vs English in vision-language models** · *ongoing research* · PyTorch
 - Investigating why vision-language models perform differently in Greek and English, using fixed images and
