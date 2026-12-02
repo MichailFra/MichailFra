@@ -6,7 +6,8 @@ focused on **AI/ML**, **software engineering** and **biomedical engineering**.
 I like building AI systems that are useful and safe: agents that respect legal and security constraints,
 models evaluated honestly and software that works end to end.
 
-🎓 Teaching assistant, Programming Lab (C), NTUA ECE, 2025–2026
+🎓 Teaching assistant, Programming Lab (C), NTUA ECE, 2025–2026  
+🏆 IEEE CS Competitive Programming member
 
 ### 🚀 Featured projects
 
@@ -35,7 +36,6 @@ models evaluated honestly and software that works end to end.
 - **Languages:** Python · C · C++ · SQL · Dart · JavaScript
 - **ML / AI:** PyTorch · PyTorch Geometric · TensorFlow/Keras · scikit-learn · NumPy · pandas · SciPy · LLM APIs (Gemini) · MCP
 - **Software:** FastAPI · Flutter · Firebase · Node.js · MySQL/MariaDB · SQLite · Git · Linux
-- **Other:** IEEE CS Competitive Programming member
 
 ### 📫 Contact
 
