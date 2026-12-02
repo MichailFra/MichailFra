@@ -11,7 +11,7 @@ models evaluated honestly, and software that works end to end.
 
 ### 🚀 Featured projects
 
-**[Prova](https://github.com/MichailFra/prova): agentic AI for outbound renewal calls** · *Gen AI Summit Hackathon, team of 5* · Python, FastAPI, SQLite, Gemini Live, MCP
+**[Prova](https://github.com/MichailFra/prova): agentic AI for outbound contract renewal calls** · *Gen AI Summit Hackathon, team of 5* · Python, FastAPI, SQLite, Gemini Live, MCP
 - Agentic AI system that processes company files, prioritises customers and makes outbound calls in Greek for
   insurance policy renewals within legal constraints.
 - Built the setup agent's file ingestion and setup workflow with prompt-injection safeguards, and implemented
