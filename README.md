@@ -66,9 +66,9 @@ models evaluated honestly, and software that works end to end.
 
 ### 🛠️ Tools I use
 
-- **Languages:** Python · C · C++ · SQL · Dart · JavaScript
-- **ML / AI:** PyTorch · PyTorch Geometric · TensorFlow/Keras · scikit-learn · NumPy · pandas · SciPy · LLM APIs (Gemini) · MCP
-- **Software:** FastAPI · Flutter · Firebase · Node.js · MySQL/MariaDB · SQLite · Git · Linux
+- **Languages:** Python · C++ · SQL · Bash · Dart · JavaScript
+- **ML / AI:** PyTorch · PyTorch Geometric · TensorFlow/Keras · scikit-learn · NumPy · pandas · SciPy · LLM APIs
+- **Software:** Linux · Git · Flutter · Firebase · MySQL/MariaDB · SQLite · FastAPI
 
 ### 📫 Contact
 
