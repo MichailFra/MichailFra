@@ -3,26 +3,45 @@
 5th-year Electrical and Computer Engineering student at the **National Technical University of Athens (NTUA)**,
 focused on **AI/ML**, **software engineering** and **biomedical engineering**.
 
-I like building AI systems that are useful and safe: agents that respect legal and security constraints,
-models evaluated honestly and software that works end to end.
+I like building AI systems that are useful *and* safe: agents that respect legal and security constraints,
+models evaluated honestly, and software that works end to end.
 
 🎓 Teaching assistant, Programming Lab (C), NTUA ECE, 2025–2026  
 🏆 IEEE CS Competitive Programming member
 
 ### 🚀 Featured projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Prova**](https://github.com/MichailFra/prova) | Agentic AI system that processes company files, prioritises customers and makes outbound calls in Greek for insurance renewals within legal constraints. I built the file ingestion with prompt-injection safeguards, consent-based call routing and adversarial tests. *Gen AI Summit Hackathon, team of 5.* | Python · FastAPI · SQLite · Gemini Live · MCP |
-| [**NTUA Map**](https://github.com/NikosSmyrnakis/NTUA-MAP) | Campus navigation app with an AI assistant, interactive maps, NFC check-ins and gamified rewards. I designed the UI/UX in Figma, implemented it in Flutter and integrated the Gemini assistant. *Team project.* | Flutter · Firebase · Gemini API · Figma |
-| [**EEG Sleep–Wake Classification**](https://github.com/MichailFra/eeg-sleep-wake-state-classification) | Sleep/wake classification of EEG signals (Sleep-EDF) with spectral features, classical ML and CNN/GRU/Transformer models, evaluated with subject-independent cross-validation. *Team project.* | Python · scikit-learn · PyTorch · MNE |
-| [**Hospital Database**](https://github.com/MichailFra/Hospital_DB) | Relational hospital database: 27 tables, 28 triggers and stored procedures enforcing staffing, billing and patient-safety rules, 15 analytical queries tuned with `EXPLAIN ANALYZE`. *Team of 3.* | MySQL/MariaDB · Node.js · Express |
+**[Prova](https://github.com/MichailFra/prova): agentic AI for outbound renewal calls** · *Gen AI Summit Hackathon, team of 5* · Python, FastAPI, SQLite, Gemini Live, MCP
+- Agentic AI system that processes company files, prioritises customers and makes outbound calls in Greek for
+  insurance policy renewals within legal constraints.
+- Built the setup agent's file ingestion and setup workflow with prompt-injection safeguards, and implemented
+  consent-based call routing and prioritisation.
+- Tested that the system blocks unauthorised actions, using adversarial tests with malicious instructions planted
+  in documents.
 
-### 🔬 Other work
+**[NTUA Map](https://github.com/NikosSmyrnakis/NTUA-MAP): campus navigation app with AI assistant** · *team project* · Flutter, Firebase, Gemini API, Figma
+- Integrated an AI assistant using the Gemini API, grounded in a structured reference file to answer questions on
+  course and exam schedules and other campus information.
+- Designed the UI/UX in Figma and implemented it in Flutter: interactive maps, live location, voice search,
+  NFC check-ins, a gamified rewards system and Firebase authentication.
+
+**[EEG sleep–wake classification](https://github.com/MichailFra/eeg-sleep-wake-state-classification)** · *team project* · Python, scikit-learn, PyTorch, MNE
+- Preprocessed Sleep-EDF EEG recordings with signal filtering and spectral feature extraction (Welch's method).
+- Trained and compared classical ML models and CNN, GRU and Transformer networks, using subject-independent
+  5-fold cross-validation.
+
+**[Hospital database](https://github.com/MichailFra/Hospital_DB)** · *team of 3* · MySQL/MariaDB, Node.js, Express
+- Designed a relational database with 27 tables covering staffing, triage, admissions, ICD-10 diagnoses,
+  DRG-based billing and EMA-coded prescriptions, and wrote 15 SQL queries for hospital reporting and analysis.
+- Implemented 28 triggers and stored procedures enforcing shift composition and rest periods, room and staff
+  overlap checks, cyclic-supervision prevention and allergy checks.
+- Added indexes and assessed query performance with `EXPLAIN ANALYZE`.
+
+### 🔬 Other work (not on GitHub)
 
 **Greek vs English in vision-language models** · *ongoing research* · PyTorch
 - Investigating why vision-language models perform differently in Greek and English, using fixed images and
-  semantically equivalent captions while accounting for tokenization differences.
+  semantically equivalent captions while accounting for tokenisation differences.
 - Building an evaluation framework that compares internal representations across transformer layers and tests
   how specific hidden-state interventions affect image–text matching.
 
