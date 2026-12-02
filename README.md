@@ -20,16 +20,30 @@ models evaluated honestly and software that works end to end.
 
 ### 🔬 Other work
 
-- **Greek vs English in vision-language models** *(ongoing research)*: how internal representations
-  relate to performance differences between Greek and English on image–text matching, comparing transformer
-  layers and testing hidden-state interventions. PyTorch.
-- **Graph embedding benchmark** *(in progress)*: NetLSD, FGSD and InfoGraph for graph classification and
-  clustering on REDDIT-MULTI-12K, NCI1 and MUTAG, measuring accuracy, runtime, memory and robustness to
-  edge perturbations. PyTorch Geometric, KarateClub.
-- **Multimodal movie recommender**: ResNet18 poster embeddings + attention-based RNN/GRU plot embeddings as
-  node features in a GraphSAGE link-prediction model (ROC-AUC 0.936). *Course project, code on request.*
-- **ML coursework**: benchmarked 7 classifiers on imbalanced data; clustered satellite and hyperspectral imagery,
-  where pretrained EfficientNetB0 features raised ARI from 0.15 to 0.51 compared to raw pixels.
+**Greek vs English in vision-language models** · *ongoing research* · PyTorch
+- Investigating why vision-language models perform differently in Greek and English, using fixed images and
+  semantically equivalent captions while accounting for tokenization differences.
+- Building an evaluation framework that compares internal representations across transformer layers and tests
+  how specific hidden-state interventions affect image–text matching.
+
+**Graph embedding benchmark** · *in progress, team project* · PyTorch Geometric, KarateClub
+- Benchmarking NetLSD, FGSD and InfoGraph for graph classification and clustering on REDDIT-MULTI-12K, NCI1 and MUTAG.
+- Evaluating predictive performance, runtime, memory use and robustness to randomly added or removed edges.
+
+**Multimodal movie recommender with GNNs** · *Deep Learning course, 2026* · PyTorch, torchvision, PyTorch Geometric
+- Fine-tuned ResNet18 for multi-label genre classification from posters (ROC-AUC 0.71 vs. 0.64 for a CNN trained
+  from scratch) and used it to extract visual embeddings.
+- Built RNN and GRU text classifiers with a custom attention mechanism on plot summaries, using class-weighted BCE
+  for severe label imbalance.
+- Trained GraphSAGE for link prediction on a heterogeneous user–movie graph; fusing visual and text embeddings gave
+  the best result (ROC-AUC 0.936 vs. 0.922 structure-only).
+
+**Machine learning coursework** · *2025* · scikit-learn, Keras
+- Benchmarked 7 classifiers with 5-fold GridSearchCV on imbalanced weather data (F1-optimised; best MLP F1 0.65).
+- Clustered EuroSAT satellite imagery with pretrained EfficientNetB0 features, raising the Adjusted Rand Index from
+  0.15 (raw pixels) to 0.51.
+- Analysed hyperspectral imagery (Indian Pines, 200 bands) with K-Means, Fuzzy C-Means and PCA, studying the
+  trade-off between dimensionality, ARI and silhouette score.
 
 ### 🛠️ Tools I use
 
