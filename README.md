@@ -3,7 +3,7 @@
 5th-year Electrical and Computer Engineering student at the **National Technical University of Athens (NTUA)**,
 focused on **AI/ML**, **software engineering** and **biomedical engineering**.
 
-I like building AI systems that are useful *and* safe: agents that respect legal and security constraints,
+I like building AI systems that are useful and safe: agents that respect legal and security constraints,
 models evaluated honestly, and software that works end to end.
 
 ### 🚀 Featured projects
