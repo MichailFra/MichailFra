@@ -6,7 +6,7 @@ focused on **AI/ML**, **software engineering** and **biomedical engineering**.
 I like building AI systems that are useful *and* safe: agents that respect legal and security constraints,
 models evaluated honestly, and software that works end to end.
 
-🎓 Teaching assistant, Programming Lab (C++), NTUA ECE, 2025–2026  
+🎓 Lab assistant, Programming (C++), NTUA ECE, 2025–2026  
 🏆 IEEE CS Competitive Programming member
 
 ### 🚀 Featured projects
