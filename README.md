@@ -5,7 +5,7 @@ focused on **AI/ML**, **software engineering** and **biomedical engineering**.
 
 I'm interested in building useful and reliable AI systems, from training and evaluating machine learning models to developing end-to-end real world applications.
 
-🎓 Lab assistant, Programming (C++), NTUA ECE, 2025–2026  
+🎓 Lab assistant, Programming, NTUA ECE, 2025–2026  
 🏆 IEEE CS Competitive Programming member
 
 ### 🚀 Featured projects
