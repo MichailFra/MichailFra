@@ -11,6 +11,10 @@ models evaluated honestly, and software that works end to end.
 
 ### 🚀 Featured projects
 
+**[Clinical Notes RAG Q&A Assistant](https://github.com/MichailFra/ClinicalRagAssistant)** · *personal project* · Python, LangChain, Hugging Face, Qdrant, Gemini API, Pydantic, Whisper
+- Built a RAG pipeline that answers questions about patients' clinical notes, using Hugging Face embeddings and a Qdrant vector database.
+- Used the Gemini API with Pydantic to return structured answers with sources. Integrated speech recognition in English and German using Whisper and evaluated the system on 17 questions, all answered correctly.
+
 **[Prova](https://github.com/MichailFra/prova): agentic AI for outbound contract renewal calls** · *Gen AI Summit Hackathon, team of 5* · Python, FastAPI, SQLite, Gemini Live, MCP
 - Agentic AI system that processes company files, prioritises customers and makes outbound calls in Greek for
   insurance policy renewals within legal constraints.
