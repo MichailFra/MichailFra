@@ -10,7 +10,7 @@ I'm interested in building useful and reliable AI systems, from training and eva
 
 ### 🚀 Featured projects
 
-**[Clinical Docoument RAG Assistant](https://github.com/MichailFra/ClinicalRagAssistant)** · *personal project* · Python, LangChain, Hugging Face, Qdrant, Gemini API, Pydantic, Whisper
+**[Clinical Document RAG Assistant](https://github.com/MichailFra/ClinicalRagAssistant)** · *personal project* · Python, LangChain, Hugging Face, Qdrant, Gemini API, Pydantic, Whisper
 - Built a RAG pipeline that answers questions about patients' clinical notes, using Hugging Face embeddings and a Qdrant vector database.
 - Used the Gemini API with Pydantic to return structured answers with sources. Integrated speech recognition in English and German using Whisper and evaluated the system on 17 questions, all answered correctly.
 
